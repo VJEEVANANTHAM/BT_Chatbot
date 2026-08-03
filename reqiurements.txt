@@ -1,0 +1,10 @@
+﻿fastapi==0.139.2
+uvicorn==0.51.0
+numpy==2.4.6
+qdrant-client==1.18.0
+python-dotenv
+langchain
+langchain-text-splitters
+langchain-google-genai
+langchain-qdrant
+

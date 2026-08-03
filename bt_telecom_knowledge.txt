@@ -1,0 +1,53 @@
+## Broadband speed troubleshooting
+If a customer reports slow broadband, ask them to run a speed test close to the router, restart the router for 30 seconds, check all cables, and test using a wired Ethernet connection where possible. Wi-Fi speed can be affected by thick walls, distance from the hub, older devices, and interference from appliances. If speed is still below the guaranteed minimum, raise a broadband fault check.
+
+## Broadband speed test guidance
+For a reliable broadband speed test, ask the customer to connect one device directly to the router with an Ethernet cable, close streaming apps and downloads, and run the test near the router if Ethernet is not possible. Compare the result with the customer's minimum guaranteed speed. If only Wi-Fi is slow but wired speed is normal, focus on Wi-Fi coverage, device limits, and interference rather than a line fault.
+
+## No internet connection
+For a complete loss of broadband service, confirm whether the router power light is on, whether the broadband light is flashing or red, and whether there is a known area outage. Ask the customer to restart the hub, check the master socket, and remove third-party extension cables. If the issue continues after checks, book an engineer or raise a line test depending on diagnostics.
+
+## Broadband keeps dropping
+If broadband disconnects repeatedly, ask when the dropouts started, how often they happen, whether all devices are affected, and whether the router lights change during the fault. Check the master socket, microfilters where used, extension cables, and any recent changes to equipment. If the connection drops on wired devices as well as Wi-Fi, run a line test or raise a broadband fault.
+
+## Wi-Fi coverage problems
+For weak Wi-Fi signal, ask the customer to place the hub in an open central location, away from thick walls, metal objects, cordless phones, microwaves, baby monitors, and other electrical equipment. Ask them to test close to the hub and then in the affected room. If speed is good near the hub but poor farther away, recommend improving hub placement, using Ethernet for fixed devices, or considering Wi-Fi discs or a mesh solution if available.
+
+## Router lights
+If the router light is stable blue or white, the broadband service is usually connected. If the light is red, orange, purple, or flashing for a long time, ask the customer to restart the hub, check the broadband cable, check the master socket or ONT, and confirm the activation date. If the warning light remains after these checks, raise diagnostics for a broadband fault or setup issue.
+
+## Fibre and ONT setup
+For full fibre broadband, the optical network terminal, also called an ONT, must have power and a stable service light before the router can connect. Ask the customer to connect the router WAN port to the ONT Ethernet port, check that the ONT power cable is secure, and avoid bending the fibre cable. If the ONT has a red or missing optical light, raise a fibre line fault or book an engineer.
+
+## Known broadband outage
+If a customer asks whether broadband is down, check for a known area outage using their postcode or account address. If there is an outage, explain that the customer does not need to complete router troubleshooting unless asked, and provide the available repair estimate. If there is no known outage, continue with router checks, cable checks, a restart, and line diagnostics.
+
+## Gaming, video calls, and high latency
+For lag, high ping, or unstable video calls, ask whether the problem happens on wired Ethernet and whether other devices are streaming or downloading at the same time. Recommend testing with Ethernet, pausing large downloads, restarting the router, and moving closer to the hub for Wi-Fi. If latency remains high on a wired connection, run diagnostics and check for a network or line issue.
+
+## Minimum guaranteed speed
+If the customer says broadband is below the guaranteed minimum speed, ask them to run a wired speed test, record the result, time, device used, and whether the router was restarted. If repeated wired tests remain below the guaranteed minimum after basic checks, raise a broadband fault investigation. Wi-Fi-only results should not be used on their own to confirm a line speed fault.
+
+## Billing and payment support
+Customers can view bills, download PDF statements, update payment methods, and manage direct debit details from their online account. If a payment failed, advise the customer to retry with a valid card or update direct debit details. Late payment fees may apply depending on the account terms. For disputed charges, collect the bill date, charge name, and affected service.
+
+## Moving home
+Customers moving home should provide the current address, new address, moving date, preferred installation date, and whether they want to keep the same package. Service availability depends on the new address. If an engineer visit is required, the customer should ensure someone over 18 is present during the appointment window.
+
+## Package upgrades
+Customers can upgrade broadband speed, add TV packages, add mobile SIMs, or move to a bundle if available at their address. Explain any contract changes, monthly price changes, equipment requirements, and activation dates before confirming. Some offers are only available to eligible existing customers.
+
+## Engineer appointments
+Engineer appointment changes should be made as early as possible. Customers need to provide account verification and the appointment reference if available. Missed appointments may incur a charge if the customer was not available or if access was not provided. If BT misses an appointment, compensation may apply under the relevant service terms.
+
+## Router setup
+To set up a BT-style hub, connect the broadband cable to the master socket or ONT, connect power, wait for the status light to become stable, then connect devices using the Wi-Fi network name and password on the hub card. If the light remains red or flashing after setup, restart the hub and check the activation date.
+
+## Account security
+For account security, never ask for full passwords or full card numbers in chat. Verify customers using approved account details only. If a customer suspects fraud, advise them to change their account password, check recent account activity, and contact the fraud support team immediately.
+
+## Complaints
+If a customer wants to complain, capture the account details, issue summary, preferred resolution, and best contact method. Explain that complaints should receive an acknowledgement and will be handled through the formal complaints process. If unresolved after the required period, customers may have escalation options through the relevant ombudsman process.
+
+## Mobile service
+For mobile signal issues, ask for the postcode, device model, whether other users are affected, and whether the issue happens indoors, outdoors, or everywhere. Ask the customer to restart the phone, check SIM placement, update network settings, and test the SIM in another device if possible.
