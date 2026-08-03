@@ -4,4 +4,4 @@ __pycache__/
 *.py[cod]
 *.log
 *.pid
-qdrant_data/
+qdrant_data/.lock
